@@ -49,3 +49,8 @@ venv/
 /else
 /find
 
+
+# Generated Q2 benchmark evidence
+docs/benchmarks/offsets.txt
+docs/benchmarks/storage.txt
+docs/benchmarks/test_*_before.txt
