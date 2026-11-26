@@ -1,0 +1,20 @@
+===============================================================================================
+BHARATBANK KAFKA PRODUCER BENCHMARK
+===============================================================================================
+Test  Codec     Linger    Messages    Time(s)   Msg/sec     Size MiB    Savings %
+A     None      0         16689       1.490     11200.67    5.894       0.00%
+B     LZ4       20        16689       1.579     10569.35    1.249       78.80%
+C     ZSTD      50        16689       1.308     12759.17    0.785       86.68%
+===============================================================================================
+
+Delivery verification:
+Test A: PASS
+Test B: PASS
+Test C: PASS
+
+Total benchmark messages: 50067
+
+Raw Kafka log sizes in bytes:
+Test A: 6,179,822 bytes
+Test B: 1,310,134 bytes
+Test C: 823,100 bytes
