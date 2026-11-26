@@ -1,0 +1,25 @@
+# One place for names and paths. Read it with bbetl.common.config.load_config().
+kafka:
+  bootstrap: ${KAFKA_BOOTSTRAP:-kafka:9092}
+  topics:
+    txn: bank.core.txn
+    upi: bank.upi.switch
+    cards: bank.cards.auth
+    account_cdc: bank.core.account_cdc
+    emi_payments: bank.loans.emi_payments
+    live_cards: bank.cards.live_auth
+    live_upi: bank.upi.live
+    dlq: bank.dlq
+    fraud_alerts: bank.alerts.fraud
+    upi_health: bank.alerts.upi_health
+    account_latest: bank.ref.account_latest
+
+paths:
+  raw: /opt/project/data/raw            # BharatBank dataset (batch sources)
+  lake: /opt/project/lake               # Delta tables: lake/bronze, lake/silver, lake/gold
+  checkpoints: /opt/project/lake/_checkpoints
+
+warehouse:
+  url: ${PG_URL:-jdbc:postgresql://postgres:5432/bankdw}
+  user: ${PG_USER:-bank}
+  password: ${PG_PASSWORD:-bank}

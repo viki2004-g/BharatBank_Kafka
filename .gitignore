@@ -1,0 +1,51 @@
+lake/
+data/raw/
+_dryrun/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Banking datasets and generated data
+data/
+lake/
+
+# Generated verification reports
+docs/q01_all_transaction_keys.txt
+docs/q01_group_run*.txt
+docs/q01_partition_verification.txt
+
+# Original workbook - redistribution permission pending
+docs/BharatBank_Kafka_ETL_Workbook.docx
+
+# Backups and archives
+*.bak
+*.zip
+*.tar.gz
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python files
+*.pyc
+__pycache__/
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Accidental terminal redirection files
+/echo
+/git
+/cat
+/else
+/find
+
